@@ -386,10 +386,11 @@ body { background: var(--bg); }
 .btn.primary:hover, .pbtn.primary:hover { filter: brightness(1.08) saturate(1.1); }
 
 /* Projects: inner tabs and feature lists */
-.ptabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 4px; }
-.ptabs button { font: inherit; font-weight: 600; font-size: 0.95rem; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass-2, var(--surface)); color: var(--muted); cursor: pointer; }
+.ptabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 22px 0 0; padding: 0 4px; border-bottom: 2px solid var(--line); }
+.ptabs button { font: inherit; font-weight: 600; font-size: 0.95rem; text-align: center; padding: 12px 10px 10px; border-radius: 14px 14px 0 0; border: 1px solid var(--line); border-bottom: none; background: var(--glass-2, var(--surface)); color: var(--muted); cursor: pointer; position: relative; top: 2px; transition: color .15s, background .15s; }
 .ptabs button:hover { color: var(--text); }
-.ptabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 10px 22px -12px var(--accent); }
+.ptabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; padding-top: 14px; box-shadow: 0 -6px 16px -10px var(--accent); }
+@media (max-width: 520px) { .ptabs button { font-size: 0.85rem; padding-left: 4px; padding-right: 4px; } }
 .pane[hidden] { display: none; }
 .card ul.feat { margin: 4px 0 12px; padding-left: 18px; color: var(--muted); font-size: 0.9rem; }
 .card ul.feat li { margin-bottom: 4px; }
