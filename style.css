@@ -386,7 +386,7 @@ body { background: var(--bg); }
 .btn.primary:hover, .pbtn.primary:hover { filter: brightness(1.08) saturate(1.1); }
 
 /* Projects: inner tabs and feature lists */
-.ptabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 22px 0 0; padding: 0 4px; border-bottom: 2px solid var(--line); }
+.ptabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 22px 0 0; padding: 0 4px; border-bottom: 2px solid var(--line); }
 .ptabs button { font: inherit; font-weight: 600; font-size: 0.95rem; text-align: center; padding: 12px 10px 10px; border-radius: 14px 14px 0 0; border: 1px solid var(--line); border-bottom: none; background: var(--glass-2, var(--surface)); color: var(--muted); cursor: pointer; position: relative; top: 2px; transition: color .15s, background .15s; }
 .ptabs button:hover { color: var(--text); }
 .ptabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; padding-top: 14px; box-shadow: 0 -6px 16px -10px var(--accent); }
