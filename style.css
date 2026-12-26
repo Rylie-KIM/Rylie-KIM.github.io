@@ -412,3 +412,21 @@ body { background: var(--bg); }
     inset 0 0 0 1px rgba(255, 255, 255, .18), 0 -8px 18px -12px color-mix(in srgb, var(--accent) 85%, transparent);
   text-shadow: 0 1px 2px rgba(10, 23, 120, .35);
 }
+
+/* Events timeline: square photo on the left of each card */
+.timeline { position: relative; display: flex; flex-direction: column; gap: 16px; padding-left: 28px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+.card.tl-item { position: relative; flex-direction: row; align-items: flex-start; gap: 20px; }
+.tl-item::before { content: ""; position: absolute; left: -26px; top: 30px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.card.tl-item > .tl-photo { flex: 0 0 168px; width: 168px; margin: 0; }
+.tl-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; display: block; }
+.card.tl-item > .tl-photo .carousel { margin: 0; }
+.tl-photo .carousel .track { border-radius: 14px; }
+.tl-photo .carousel .nav { transform: translateY(-50%) scale(0.75); }
+.card.tl-item > .tl-text { flex: 1; min-width: 0; margin: 0 !important; }
+.tl-text p:last-child { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .card.tl-item { gap: 14px; }
+  .card.tl-item > .tl-photo { flex-basis: 88px; width: 88px; }
+  .tl-photo .carousel .nav { display: none; }
+}
